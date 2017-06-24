@@ -7,3 +7,10 @@ Corrigi com isso:
 
 * Se der problema com o activesupport ao tentar dar **bundle install**, olhar este link:
 https://stackoverflow.com/questions/41757144/your-bundle-is-locked-to-rake-12-0-0-but-that-version-could-not-be-found-in-a
+
+## Postgres
+
+> PG::ConnectionBad: FATAL:  password authentication failed for user "postgres"
+
+Corrigi com: https://stackoverflow.com/questions/12720967/how-to-change-postgresql-user-password
+
